@@ -1,1 +1,1 @@
-see https://pythondiscord.com/pages/roles/
+See https://pythondiscord.com/pages/roles/
